@@ -1,0 +1,6 @@
+Strona gry na GitHub Pages (repozytorium Sudoku-Copybook.github.io, Public)
+1. Rozpakuj zip.
+2. Add file > Upload files: przeciągnij wszystko (index.html, privacy.html, app-ads.txt, icon.png i folder img). Commit changes.
+3. Po kilku minutach: strona https://sudoku-copybook.github.io/
+   Polityka prywatności do Play Console: https://sudoku-copybook.github.io/privacy.html
+4. Play Console, dane kontaktowe: witryna https://sudoku-copybook.github.io/
